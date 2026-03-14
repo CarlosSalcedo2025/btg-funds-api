@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: btg-funds-api
+  data:
+    mongodb:
+      uri: mongodb://localhost:27018/btg_funds
+  mongodb:
+    uri: mongodb://localhost:27018/btg_funds
+  main:
+    web-application-type: servlet
+
+server:
+  port: 8080
